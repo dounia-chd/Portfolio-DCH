@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="40" y="40" width="720" height="520" rx="24" fill="#ffffff" opacity="0.95"/>
+  <text x="400" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#4285F4">Google Cloud</text>
+  <text x="400" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#111827">Security Operations</text>
+  <text x="400" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="600" fill="#2563eb">SOAR Developer</text>
+  <text x="400" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#374151">Dounia Chraoua</text>
+  <text x="400" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#6b7280">Professional Credential</text>
+</svg>
